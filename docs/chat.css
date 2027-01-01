@@ -16,7 +16,7 @@ textarea::placeholder{color:#b0a8b5}
 #thread:not(:empty){padding:16px 0 32px;max-height:55dvh;overflow:auto;scrollbar-width:thin}
 .message{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.65;font-size:17px;width:fit-content;max-width:85%;margin:12px 8px 20px}
 .user{margin-left:auto;background:#302932;border-radius:20px 20px 4px 20px;padding:12px 20px}
-.assistant{padding-left:44px;background:url(logo.svg) no-repeat 0 0/32px;min-height:34px}
+.assistant{padding-left:44px;background:url(logo.svg?v=ink1) no-repeat 0 0/32px;min-height:34px}
 [hidden]{display:none!important}
 @media(max-width:640px){
 header{flex-wrap:wrap;gap:8px}

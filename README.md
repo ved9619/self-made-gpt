@@ -1,4 +1,4 @@
-# Self Made GPT
+# Inkturn
 
 [Chat](https://ved9619.github.io/self-made-gpt/) · [The Bard](https://ved9619.github.io/self-made-gpt/bard.html)
 
