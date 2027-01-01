@@ -1,6 +1,14 @@
 # Self Made GPT
 
-[Try The Bard in your browser](https://ved9619.github.io/self-made-gpt/)
+[Chat](https://ved9619.github.io/self-made-gpt/) · [The Bard](https://ved9619.github.io/self-made-gpt/bard.html)
+
+Chat runs the pretrained HuggingFaceTB/SmolLM2-360M-Instruct model in a
+browser worker via Transformers.js. Sending the first message loads
+approximately 365 MB of weights plus runtime files. Chat keeps up to six
+recent exchanges in memory within a 4,200-character budget. New chat or
+refresh clears the conversation. No inference server or API key is required.
+
+## The Bard
 
 A small character-level Transformer built from scratch in PyTorch, following
 [Andrej Karpathy’s GPT lecture](https://www.youtube.com/watch?v=kCc8FmEb1nY)
