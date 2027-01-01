@@ -43,3 +43,9 @@ textarea{min-height:100px}footer{align-items:flex-start;flex-direction:column;ga
 .controls div,.controls label{justify-content:space-between;width:100%}
 .controls div label{width:auto}input{flex:1;min-width:40px}
 .label{font-size:10px;letter-spacing:1.2px}}
+canvas{height:auto;aspect-ratio:1400/580}
+@media(max-width:600px){
+  canvas{width:68%;bottom:0}
+  textarea{min-height:125px}
+  section p{max-width:49%}
+}
