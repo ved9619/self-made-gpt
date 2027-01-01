@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Bard · Self Made GPT</title>
+<link rel="stylesheet" href="style.css">
+<header><strong><span>✴</span> Self Made GPT</strong><a href="https://github.com/ved9619/self-made-gpt">View on GitHub ↗</a></header>
+<main>
+<section>
+<canvas width="1400" height="580" aria-hidden="true"></canvas>
+<div class="label">01 &nbsp; / &nbsp; Shakespeare model</div>
+<h1>The <i>Bard</i></h1>
+<p>Write the first line. Let a tiny GPT trained on<br> Shakespeare imagine what comes next.</p>
+</section>
+<article>
+<div class="row"><label for="prompt" class="label">Opening line</label><button id="shuffle">⤨ &nbsp; Try another</button></div>
+<textarea id="prompt" rows="2" maxlength="500" placeholder="Enter a line of your own…">ROMEO:
+But soft, what light through yonder window breaks?</textarea>
+<div class="controls">
+<div><label for="temp">Temperature</label> <output id="value">0.85</output>
+<input type="range" min=".25" max="1.5" step=".05" value=".85" id="temp"></div>
+<label>Length <select id="length"><option value="100">100 chars</option><option selected value="250">250 chars</option><option value="500">500 chars</option></select></label>
+<button disabled id="run">Loading…</button>
+</div>
+<div role="status" id="status"></div>
+<div id="result" hidden>
+<div class="row"><span class="label">Continuation</span><button id="copy">Copy text</button></div>
+<div id="story"></div>
+</div>
+</article>
+<footer><span id="local">Loading model…</span><span>161,985 parameters &nbsp; · &nbsp; 64-character context</span></footer>
+<details><summary>About the model</summary><p>Built by Vedant Pawar following <a href="https://www.youtube.com/watch?v=kCc8FmEb1nY">Andrej Karpathy’s GPT tutorial</a>. This small Transformer learned from Tiny Shakespeare over 2,000 training steps. It predicts one character at a time using the last 64 characters, so expect invented words and unusual dialogue. Lower temperatures favor likely characters. Higher values add variety.</p></details>
+</main>
+<script src="art.js"></script>
+<script src="app.js"></script>
+</html>

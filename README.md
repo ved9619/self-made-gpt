@@ -1,5 +1,7 @@
 # Self Made GPT
 
+[Try The Bard in your browser](https://ved9619.github.io/self-made-gpt/)
+
 A small character-level Transformer built from scratch in PyTorch, following
 [Andrej Karpathy’s GPT lecture](https://www.youtube.com/watch?v=kCc8FmEb1nY)
 and [companion repository](https://github.com/karpathy/ng-video-lecture).
@@ -51,3 +53,11 @@ checkpoint. Keep a separate file for each experiment.
 
 The CPU configuration uses 64 embedding dimensions and batches of 16.
 Training texts, checkpoints and the virtual environment stay out of Git.
+
+## Browser demo
+
+GitHub Pages serves docs/. Run `.venv/bin/python export_web.py` to replace the
+published weights with a compatible checkpoint before committing. Only export
+models trained on text you intend to share publicly. The worker implements
+the architecture above with the tanh approximation to GELU. Prompts stay
+in the browser. Preview with `python3 -m http.server 8000 --directory docs`.
